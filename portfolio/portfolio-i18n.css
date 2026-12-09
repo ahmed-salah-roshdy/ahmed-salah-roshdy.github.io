@@ -1,0 +1,294 @@
+/* Shared bilingual styling: Arabic font, RTL fixes and language switcher.
+   Loaded by index.html, logos.html, motion.html and digital.html. */
+
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap");
+
+/* ---------------------------------------------------------------
+   Language switcher
+   --------------------------------------------------------------- */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  flex: 0 0 auto;
+  padding: 3px;
+  border: 1px solid #41445d;
+  border-radius: 999px;
+  background: #101320;
+  box-shadow: 0 2px 10px #0004;
+  direction: ltr;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+.lang-switch button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #aeb4c8;
+  font: 800 11px/1 Arial, Helvetica, sans-serif;
+  letter-spacing: .04em;
+  padding: 8px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  min-width: 34px;
+  transition: background .18s, color .18s;
+}
+
+.lang-switch button:hover {
+  color: #eafcff;
+  background: #1c2637;
+}
+
+.lang-switch button.active,
+.lang-switch button[aria-pressed="true"] {
+  background: linear-gradient(120deg, #66c1d1, #7f4199);
+  color: #08090e;
+}
+
+.lang-switch .lang-sep {
+  color: #4a4e63;
+  font-size: 10px;
+  padding: 0 1px;
+}
+
+.lang-switch button:focus-visible {
+  outline: 2px solid #66c1d1;
+  outline-offset: 2px;
+}
+
+/* ---------------------------------------------------------------
+   Arabic typography
+   --------------------------------------------------------------- */
+html[lang="ar"] body,
+html[lang="ar"] button,
+html[lang="ar"] input,
+html[lang="ar"] select,
+html[lang="ar"] textarea {
+  font-family: "Cairo", "Segoe UI", Tahoma, "Noto Naskh Arabic", "Geeza Pro", Arial, sans-serif;
+}
+
+/* Arabic script must not receive tracking: letter-spacing breaks joining. */
+html[lang="ar"] *,
+html[lang="ar"] *::before,
+html[lang="ar"] *::after {
+  letter-spacing: normal !important;
+}
+
+html[lang="ar"] body {
+  line-height: 1.8;
+}
+
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] .hero h1,
+html[lang="ar"] .role,
+html[lang="ar"] .section-top h2,
+html[lang="ar"] .panel h3,
+html[lang="ar"] .skillcard h3,
+html[lang="ar"] .contactbox h2,
+html[lang="ar"] .visual-text .big,
+html[lang="ar"] .info h2,
+html[lang="ar"] .project-info h2,
+html[lang="ar"] .viewer-head h2,
+html[lang="ar"] .dialog-head h2,
+html[lang="ar"] .info h2 {
+  letter-spacing: 0 !important;
+}
+
+html[lang="ar"] .eyebrow,
+html[lang="ar"] .num,
+html[lang="ar"] .category,
+html[lang="ar"] .label,
+html[lang="ar"] .mark,
+html[lang="ar"] .gallery-cta,
+html[lang="ar"] .btn,
+html[lang="ar"] .back,
+html[lang="ar"] .client,
+html[lang="ar"] .tool,
+html[lang="ar"] .filters button,
+html[lang="ar"] .count,
+html[lang="ar"] .stat span {
+  letter-spacing: 0;
+}
+
+html[lang="ar"] .hero p.summary,
+html[lang="ar"] .intro p,
+html[lang="ar"] .section-top p,
+html[lang="ar"] .panel p,
+html[lang="ar"] .bullets li,
+html[lang="ar"] .skillcard p,
+html[lang="ar"] .info p {
+  line-height: 1.85;
+}
+
+html[lang="ar"] .visual-text .big {
+  white-space: normal;
+}
+
+/* Keep Latin brand names tidy inside Arabic runs. */
+html[lang="ar"] .client-name,
+html[lang="ar"] .tool,
+html[lang="ar"] .back,
+html[lang="ar"] .brand {
+  unicode-bidi: plaintext;
+}
+
+/* ---------------------------------------------------------------
+   RTL layout repairs
+   --------------------------------------------------------------- */
+html[dir="rtl"] .skip {
+  left: auto;
+  right: 20px;
+}
+
+/* Main page hero: mirror the dark gradient so the text side stays readable. */
+html[dir="rtl"] .hero::before {
+  background-image:
+    linear-gradient(270deg, #08090eff 0%, #08090edb 22%, #08090e55 49%, #08090e00 75%),
+    linear-gradient(0deg, #08090e 0%, #08090e00 18%, #08090e00 96%, #08090e70 100%),
+    var(--motion-art);
+}
+
+html[dir="rtl"] .hero::after {
+  background: linear-gradient(270deg, #08090e30, transparent 65%);
+}
+
+html[dir="rtl"] .bullets {
+  padding-left: 0;
+  padding-right: 19px;
+}
+
+html[dir="rtl"] .bullets li {
+  padding-left: 0;
+  padding-right: 3px;
+}
+
+html[dir="rtl"] .tool {
+  padding: 8px 8px 8px 12px;
+}
+
+html[dir="rtl"] .client-name {
+  padding: 0 0 0 15px;
+}
+
+html[dir="rtl"] .client-arrow {
+  right: auto;
+  left: 15px;
+  margin-left: 0;
+  margin-right: auto;
+}
+
+html[dir="rtl"] .client-arrow svg,
+html[dir="rtl"] .gallery-cta svg,
+html[dir="rtl"] .project-arrow svg,
+html[dir="rtl"] .open svg,
+html[dir="rtl"] .back svg,
+html[dir="rtl"] .contactlink .arrow {
+  transform: scaleX(-1);
+}
+
+html[dir="rtl"] .gallery-cta svg {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+html[dir="rtl"] .hero-visual .tag {
+  right: auto;
+  left: -12px;
+}
+
+html[dir="rtl"] .visual-caption {
+  right: auto;
+  left: 0;
+}
+
+html[dir="rtl"] .visual-text small {
+  text-align: left;
+}
+
+html[dir="rtl"] .skillcard::before {
+  right: auto;
+  left: -35px;
+}
+
+html[dir="rtl"] .section-top .num {
+  direction: rtl;
+}
+
+/* Logos gallery */
+html[dir="rtl"] .project-info p {
+  text-align: right;
+}
+
+/* Motion gallery */
+html[dir="rtl"] .duration {
+  right: auto;
+  left: 12px;
+}
+
+html[dir="rtl"] .play svg {
+  margin-left: 0;
+  margin-right: 3px;
+}
+
+/* Digital gallery */
+html[dir="rtl"] .eyebrow::before {
+  margin-right: 0;
+  margin-left: 10px;
+}
+
+html[dir="rtl"] .cover-number {
+  left: auto;
+  right: 14px;
+}
+
+html[dir="rtl"] .cover-action {
+  right: auto;
+  left: 16px;
+}
+
+html[dir="rtl"] .cover-action span,
+html[dir="rtl"] .view span {
+  transform: scaleX(-1);
+  display: inline-block;
+}
+
+/* ---------------------------------------------------------------
+   Responsive / print
+   --------------------------------------------------------------- */
+@media (max-width: 620px) {
+  .lang-switch {
+    padding: 2px;
+  }
+  .lang-switch button {
+    padding: 7px 8px;
+    min-width: 30px;
+  }
+  .lang-switch .lang-sep {
+    display: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .lang-switch button {
+    padding: 6px 7px;
+    font-size: 10px;
+    min-width: 27px;
+  }
+}
+
+@media print {
+  .lang-switch {
+    display: none !important;
+  }
+  html[dir="rtl"] .hero::before,
+  html[dir="rtl"] .hero::after {
+    display: none !important;
+  }
+  html[dir="rtl"] .bullets {
+    padding-right: 15pt;
+    padding-left: 0;
+  }
+}

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -12,6 +12,8 @@
 dialog{width:min(1040px,calc(100% - 32px));max-width:none;max-height:94dvh;overflow:auto;border:1px solid #49415b;border-radius:18px;background:#11121c;padding:0;color:var(--ink);box-shadow:0 30px 110px #000b}dialog::backdrop{background:#03040bf0;backdrop-filter:blur(6px)}.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:18px 20px;border-bottom:1px solid var(--line)}.dialog-head h2{font-size:clamp(16px,2.4vw,24px);margin:0;line-height:1.25}.dialog-head button,.dialog-foot button{border:1px solid #3c3b50;background:#1b1b2a;padding:8px 14px;border-radius:10px}.dialog-head button:hover,.dialog-foot button:hover{border-color:var(--cyan);color:var(--cyan)}.player{background:#000;display:flex;justify-content:center;align-items:center;min-height:180px}.player video{width:100%;max-height:70dvh;display:block;object-fit:contain}.dialog-foot{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;gap:12px}.dialog-foot span{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}.hint{font-size:12px;color:var(--muted);text-align:center;padding:0 15px 15px}.hint a{color:var(--cyan);text-decoration:underline}.error{display:none}.error.show{display:block;padding:12px;text-align:center;color:#e7b6c8}
 @media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{grid-template-columns:1fr;gap:18px}.intro p{max-width:620px}.nav,.wrap{width:calc(100% - 64px)}}@media(max-width:620px){.nav,.wrap{width:calc(100% - 36px)}.nav{height:66px}.brand{font-size:13px;gap:8px}.mark{width:34px;height:34px}.back{font-size:12px}.intro{padding:45px 0 25px}.grid{grid-template-columns:1fr;gap:16px;padding-bottom:40px}.toolbar{padding:16px 0 21px}.project-info{padding:16px}.dialog-head,.dialog-foot{padding:12px}.dialog-foot button{padding:8px 9px;font-size:12px}.player video{max-height:65dvh}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
 </style>
+<link rel="stylesheet" href="./portfolio-i18n.css">
+<script src="./portfolio-i18n.js"></script>
 </head>
 <body>
 <header><nav class="nav"><a class="brand" href="./#main"><span class="mark">AR</span>Ahmed Salah Roshdy</a><a class="back" href="./#skills"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m7 7-7-7 7-7"/></svg>Back to portfolio</a></nav></header>
@@ -39,11 +41,17 @@ dialog{width:min(1040px,calc(100% - 32px));max-width:none;max-height:94dvh;overf
 <footer><div class="wrap"><span>© 2026 Ahmed Salah Roshdy</span><a href="./#skills">Return to expertise ↗</a></div></footer>
 <dialog id="viewer" aria-labelledby="video-title"><div class="dialog-head"><h2 id="video-title">Video project</h2><button type="button" id="close" aria-label="Close video player">✕</button></div><div class="player"><video id="video" controls playsinline preload="none" aria-label="Project video"></video></div><p class="error" id="error">Video couldn't load. Try opening it directly below.</p><div class="dialog-foot"><button id="previous" type="button" aria-label="Previous video">← Previous</button><span id="position" aria-live="polite">1 / 17</span><button type="button" id="next" aria-label="Next video">Next →</button></div><div class="hint"><a id="direct" href="#" target="_blank" rel="noopener">Open video directly</a></div></dialog>
 <script>
-(()=>{const cards=[...document.querySelectorAll('.project')],filters=[...document.querySelectorAll('[data-filter]')],viewer=document.getElementById('viewer'),video=document.getElementById('video'),title=document.getElementById('video-title'),position=document.getElementById('position'),direct=document.getElementById('direct'),error=document.getElementById('error');let active=cards,index=0,returnFocus=null;
-function select(i){index=(i+active.length)%active.length;const card=active[index];video.pause();error.classList.remove('show');title.textContent=card.dataset.title;video.poster=card.querySelector('img').getAttribute('src');video.src=card.getAttribute('href');direct.href=video.src;position.textContent=(index+1)+' / '+active.length;video.load();video.play().catch(()=>{});}
+(()=>{
+const I18N = window.PortfolioI18N || { t: value => value, count: n => n + ' projects' };
+const cards=[...document.querySelectorAll('.project')],filters=[...document.querySelectorAll('[data-filter]')],viewer=document.getElementById('viewer'),video=document.getElementById('video'),title=document.getElementById('video-title'),position=document.getElementById('position'),direct=document.getElementById('direct'),error=document.getElementById('error'),count=document.getElementById('count');
+let active=cards,index=0,returnFocus=null;
+function label(card){return I18N.t(card.dataset.title);}
+function renderCount(){count.textContent=I18N.count(active.length);}
+function select(i){index=(i+active.length)%active.length;const card=active[index];video.pause();error.classList.remove('show');title.textContent=label(card);video.poster=card.querySelector('img').getAttribute('src');video.src=card.getAttribute('href');direct.href=video.src;position.textContent=(index+1)+' / '+active.length;video.load();video.play().catch(()=>{});}
 cards.forEach(card=>card.addEventListener('click',e=>{if(!viewer.showModal)return;e.preventDefault();returnFocus=card;viewer.showModal();select(active.indexOf(card));}));
-filters.forEach(button=>button.addEventListener('click',()=>{filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));const format=button.dataset.filter;cards.forEach(card=>card.hidden=format!=='all'&&!card.classList.contains(format));active=cards.filter(card=>!card.hidden);document.getElementById('count').textContent=active.length+' projects';}));
+filters.forEach(button=>button.addEventListener('click',()=>{filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));const format=button.dataset.filter;cards.forEach(card=>card.hidden=format!=='all'&&!card.classList.contains(format));active=cards.filter(card=>!card.hidden);renderCount();}));
 document.getElementById('close').addEventListener('click',()=>viewer.close());document.getElementById('previous').addEventListener('click',()=>select(index-1));document.getElementById('next').addEventListener('click',()=>select(index+1));video.addEventListener('error',()=>{if(viewer.open) error.classList.add('show');});viewer.addEventListener('close',()=>{video.pause();video.removeAttribute('src');video.removeAttribute('poster');video.load();returnFocus?.focus();});viewer.addEventListener('click',e=>{if(e.target===viewer){const rect=viewer.getBoundingClientRect();if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)viewer.close();}});viewer.addEventListener('keydown',e=>{if(e.target===video)return;if(e.key==='ArrowLeft'){e.preventDefault();select(index-1)}if(e.key==='ArrowRight'){e.preventDefault();select(index+1)}});
+document.addEventListener('portfolio:languagechange',()=>{renderCount();if(viewer.open&&active[index])title.textContent=label(active[index]);});
 })();
 </script>
 </body></html>
