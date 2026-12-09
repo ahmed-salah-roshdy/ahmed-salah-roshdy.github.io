@@ -79,7 +79,7 @@
     "Digital campaigns and visual content": "حملات رقمية ومحتوى بصري",
     "View campaign projects": "عرض مشاريع الحملات",
     "Digital advertising — view eight campaign projects": "الإعلان الرقمي — عرض ثمانية مشاريع حملات",
-    "Print and packaging — view six projects": "المطبوعات والتغليف — عرض ستة مشاريع",
+    "Print and packaging — view seven projects": "المطبوعات والتغليف — عرض سبعة مشاريع",
     "Corporate and educational — view 15 mockups": "مؤسسي وتعليمي — عرض 15 موك أب",
     "View print gallery": "عرض معرض المطبوعات",
     "View mockup gallery": "عرض معرض الموك أب",
@@ -273,7 +273,7 @@
     "Portfolio collection of robotics social media designs": "مجموعة بورتفوليو لتصاميم سوشيال ميديا الروبوتات",
 
     /* ---------- print gallery ---------- */
-    "6 projects / Print design": "6 مشاريع / تصميم المطبوعات",
+    "7 projects / Print design": "7 مشاريع / تصميم المطبوعات",
     "Print &": "المطبوعات",
     "packaging": "والتغليف",
     "Explore print, packaging and identity presentation work. Open a project and scroll through the complete visual presentation": "استكشف أعمال المطبوعات والتغليف وعروض الهوية. افتح مشروعًا ومرّر لاستعراض العرض البصري الكامل",
@@ -297,6 +297,26 @@
     "Printed identity presentation for the WRO 2026 robotics event": "عرض هوية مطبوع لفعالية WRO 2026 للروبوتات",
     "Corporate identity presentation board for Tamayuz": "لوحة عرض الهوية المؤسسية لتمايز",
     "Visual identity for the Saudi Aviation Exhibition 2026": "هوية بصرية لمعرض الطيران السعودي 2026",
+
+    /* ---------- print gallery — 2026 case studies ---------- */
+    "FIRST Saudi Arabia packaging design": "تصميم تغليف FIRST السعودية",
+    "WEST SOMID real estate identity": "هوية WEST SOMID العقارية",
+    "Brochure and publication design": "تصميم البروشورات والمطبوعات",
+    "WRO 2026 event merchandise and collateral": "WRO 2026 — منتجات ومطبوعات الفعالية",
+    "Tamayuz corporate identity": "هوية تمايز المؤسسية",
+    "Saudi Aviation Forum 2026 event identity": "هوية فعالية منتدى الطيران السعودي 2026",
+    "Insurance Authority brand identity": "هوية هيئة التأمين",
+    "Packaging / Robotics": "تغليف / روبوتات",
+    "Real estate / Brand identity": "عقارات / هوية علامة",
+    "Event identity / Merchandise": "هوية فعالية / منتجات",
+    "Brand identity / Applications": "هوية علامة / تطبيقات",
+    "Packaging and welcome experience for FIRST Saudi Arabia robotics kits": "تجربة تغليف واستقبال لأطقم روبوتات FIRST السعودية",
+    "Complete corporate identity and stationery system for WEST SOMID": "هوية مؤسسية ونظام مطبوعات مكتبية متكامل لـ WEST SOMID",
+    "Corporate brochures, company profiles and publication covers": "بروشورات مؤسسية وملفات تعريفية وأغلفة إصدارات",
+    "Branded merchandise and event collateral for WRO 2026": "منتجات تحمل العلامة ومطبوعات فعالية WRO 2026",
+    "Corporate identity and brand applications for Tamayuz": "هوية مؤسسية وتطبيقات علامة لتمايز",
+    "Event identity and applications for the Saudi international aviation forum 2026": "هوية فعالية وتطبيقات لمنتدى الطيران السعودي الدولي 2026",
+    "Brand system and applications for the Insurance Authority": "نظام هوية وتطبيقات لهيئة التأمين",
 
     /* ---------- mockup gallery ---------- */
     "15 mockups / Corporate & educational": "15 موك أب / مؤسسي وتعليمي",
