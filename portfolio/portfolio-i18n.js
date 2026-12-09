@@ -78,7 +78,7 @@
     "Digital advertising": "الإعلان الرقمي",
     "Digital campaigns and visual content.": "حملات رقمية ومحتوى بصري.",
     "View campaign projects": "عرض مشاريع الحملات",
-    "Digital advertising — view two campaign projects": "الإعلان الرقمي — عرض مشروعي حملات",
+    "Digital advertising — view one campaign project": "الإعلان الرقمي — عرض مشروع حملة واحد",
     "Image production": "إنتاج الصور",
     "Photo editing and AI-assisted design.": "معالجة الصور وتصميم بمساعدة الذكاء الاصطناعي.",
     "Print design": "تصميم المطبوعات",
@@ -195,7 +195,7 @@
     /* ---------- digital gallery ---------- */
     "Digital advertising and campaign design by Ahmed Salah Roshdy.": "الإعلان الرقمي وتصميم الحملات لأحمد صلاح رشدي.",
     "← Back to portfolio": "→ العودة إلى ملف الأعمال",
-    "02 projects / Digital advertising": "مشروعان / الإعلان الرقمي",
+    "01 project / Digital advertising": "مشروع واحد / الإعلان الرقمي",
     "Campaigns &": "حملات",
     "visual design.": "وتصميم بصري.",
     "Explore selected event branding and advertising campaigns. Open a project and scroll through the complete visual presentation.": "استكشف مختارات من هويات الفعاليات والحملات الإعلانية. افتح مشروعًا ومرّر لاستعراض العرض البصري الكامل.",
