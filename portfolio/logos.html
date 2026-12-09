@@ -21,7 +21,7 @@ h1 span{color:#a6dfe9;background:linear-gradient(105deg,#66c1d1,#83b8e6 44%,#c69
 .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:19px;padding:0 0 64px}
 .project{display:flex;flex-direction:column;position:relative;overflow:hidden;border-radius:16px;background:linear-gradient(145deg,#171b2a,#11131e);border:1px solid var(--line);transition:transform .2s,border-color .2s,box-shadow .2s}
 .project:hover{transform:translateY(-4px);border-color:#66c1d1;box-shadow:0 14px 40px #0008}
-.project-image{aspect-ratio:3/2;overflow:hidden;background:#171925}
+.project-image{aspect-ratio:2/3;overflow:hidden;background:#171925}
 .project-image img{height:100%;width:100%;display:block;object-fit:contain;transition:transform .35s ease}
 .project:hover .project-image img{transform:scale(1.025)}
 .project-info{padding:19px 20px 21px;display:flex;align-items:center;justify-content:space-between;gap:12px}
@@ -38,44 +38,52 @@ dialog::backdrop{background:#020307e8;backdrop-filter:blur(7px)}
 .icon-btn{width:40px;height:40px;background:#191d2d;border:1px solid #454962;border-radius:10px;color:#f7f7fc;display:grid;place-items:center}
 .icon-btn:hover{border-color:var(--cyan);color:var(--cyan)}.viewer-counter{color:#b9c2da;font-size:12px;white-space:nowrap;margin:0 5px}
 .viewer-image{display:block;width:100%;height:auto;max-height:calc(92vh - 88px);object-fit:contain;background:#090b12}
-@media(min-width:1050px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.project:last-child{grid-column:2}}
+@media(min-width:1050px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:800px){.wrap{padding:0 24px}.intro{display:block;padding:40px 0 28px}.intro p{margin-top:14px;max-width:520px}.gallery{gap:12px}.project-info{padding:15px}.project-info h2{font-size:19px}.navrow{min-height:70px}}
 @media(max-width:520px){.wrap{padding:0 16px}.gallery{grid-template-columns:1fr}.project-info h2{font-size:21px}.logo{width:38px;height:38px}.mark{font-size:12px;gap:8px}.back{padding:8px 12px;font-size:11px}.viewer-head{padding:10px;flex-wrap:wrap}.viewer-controls{justify-content:space-between;width:100%}.viewer-image{max-height:calc(90vh - 120px)}.foot{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project,.project-image img{transition:none}}
 </style>
-<link rel="stylesheet" href="./portfolio-i18n.css?v=4">
-<script src="./portfolio-i18n.js?v=4"></script>
+<link rel="stylesheet" href="./portfolio-i18n.css?v=5">
+<script src="./portfolio-i18n.js?v=5"></script>
 </head>
 <body>
 <header class="topbar"><div class="wrap navrow"><a href="index.html" class="mark" aria-label="Ahmed Salah Roshdy, portfolio"><span class="logo">AS.</span><span>AHMED SALAH</span></a><a href="index.html#skills" class="back"><svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7M5 12h14"/></svg>Back to portfolio</a></div></header>
-<main class="wrap"><div class="intro"><div><div class="eyebrow">07 designs / Brand &amp; identity</div><h1>Logo &amp; brand <span>identity</span></h1></div><p>Select any design to explore its logo and visual applications in full. Use the arrows to browse the collection</p></div>
-<div class="gallery" aria-label="Logo and visual identity designs"><a class="project" href="logo-ofoq.webp" data-project="0" data-title="OFOQ" data-ar="أفق" aria-label="View OFOQ logo presentation">
-  <div class="project-image"><img src="logo-ofoq.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="OFOQ logo and visual identity presentation"></div>
-  <div class="project-info"><div><div class="category">Logo · Visual identity</div><h2>OFOQ</h2><p lang="ar" dir="rtl">أفق</p></div><span class="project-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
+<main class="wrap"><div class="intro"><div><div class="eyebrow">09 designs / Brand &amp; identity</div><h1>Logo &amp; brand <span>identity</span></h1></div><p>Select any design to explore its logo and visual applications in full. Use the arrows to browse the collection</p></div>
+<div class="gallery" aria-label="Logo and visual identity designs"><a class="project" href="logo-nis.jpg" data-project="0" data-title="NIS" data-ar="NIS لحلول الأعمال" aria-label="View NIS logo presentation">
+  <div class="project-image"><img src="logo-nis.jpg" width="857" height="1500" loading="lazy" decoding="async" alt="NIS logo and visual identity presentation"></div>
+  <div class="project-info"><div><div class="category">Logo · Business identity</div><h2>NIS</h2><p lang="ar" dir="rtl">NIS لحلول الأعمال</p></div><span class="project-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
 </a>
-<a class="project" href="logo-al-mumar.webp" data-project="1" data-title="Al Mumar" data-ar="منهج المعمار للاستشارات الهندسية" aria-label="View Al Mumar logo presentation">
-  <div class="project-image"><img src="logo-al-mumar.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Al Mumar logo and visual identity presentation"></div>
+<a class="project" href="logo-al-mumar.jpg" data-project="1" data-title="Al Mumar" data-ar="منهج المعمار للاستشارات الهندسية" aria-label="View Al Mumar logo presentation">
+  <div class="project-image"><img src="logo-al-mumar.jpg" width="857" height="1500" loading="lazy" decoding="async" alt="Al Mumar logo and visual identity presentation"></div>
   <div class="project-info"><div><div class="category">Logo · Engineering identity</div><h2>Al Mumar</h2><p lang="ar" dir="rtl">منهج المعمار للاستشارات الهندسية</p></div><span class="project-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
 </a>
-<a class="project" href="logo-childrens-day.webp" data-project="2" data-title="Children’s Day" data-ar="مكتبة الملك فهد الوطنية" aria-label="View Children’s Day logo presentation">
-  <div class="project-image"><img src="logo-childrens-day.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Children’s Day logo and visual identity presentation"></div>
-  <div class="project-info"><div><div class="category">Logo · Event identity</div><h2>Children’s Day</h2><p lang="ar" dir="rtl">مكتبة الملك فهد الوطنية</p></div><span class="project-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
-</a>
-<a class="project" href="logo-env-bio.webp" data-project="3" data-title="ENV.BIO" data-ar="بيئي وحيوي" aria-label="View ENV.BIO logo presentation">
-  <div class="project-image"><img src="logo-env-bio.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="ENV.BIO logo and visual identity presentation"></div>
+<a class="project" href="logo-env-bio.jpg" data-project="2" data-title="ENV.BIO" data-ar="بيئي وحيوي" aria-label="View ENV.BIO logo presentation">
+  <div class="project-image"><img src="logo-env-bio.jpg" width="857" height="1500" loading="lazy" decoding="async" alt="ENV.BIO logo and visual identity presentation"></div>
   <div class="project-info"><div><div class="category">Logo · Environmental identity</div><h2>ENV.BIO</h2><p lang="ar" dir="rtl">بيئي وحيوي</p></div><span class="project-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
 </a>
-<a class="project" href="logo-linakun.webp" data-project="4" data-title="Linakun" data-ar="لنكن" aria-label="View Linakun logo presentation">
-  <div class="project-image"><img src="logo-linakun.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Linakun logo and visual identity presentation"></div>
-  <div class="project-info"><div><div class="category">Logo · Environmental identity</div><h2>Linakun</h2><p lang="ar" dir="rtl">لنكن</p></div><span class="project-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
+<a class="project" href="logo-diamond-stones.jpg" data-project="3" data-title="Diamond Stones" data-ar="مؤسسة الحجار الماسية التجارية" aria-label="View Diamond Stones logo presentation">
+  <div class="project-image"><img src="logo-diamond-stones.jpg" width="857" height="1500" loading="lazy" decoding="async" alt="Diamond Stones logo and visual identity presentation"></div>
+  <div class="project-info"><div><div class="category">Logo · Corporate identity</div><h2>Diamond Stones</h2><p lang="ar" dir="rtl">مؤسسة الحجار الماسية التجارية</p></div><span class="project-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
 </a>
-<a class="project" href="logo-kateb.webp" data-project="5" data-title="Kateb" data-ar="كاتب وماكتب" aria-label="View Kateb logo presentation">
-  <div class="project-image"><img src="logo-kateb.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Kateb logo and visual identity presentation"></div>
+<a class="project" href="logo-childrens-day.jpg" data-project="4" data-title="Children’s Day" data-ar="مكتبة الملك فهد الوطنية" aria-label="View Children’s Day logo presentation">
+  <div class="project-image"><img src="logo-childrens-day.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="Children’s Day logo and visual identity presentation"></div>
+  <div class="project-info"><div><div class="category">Logo · Event identity</div><h2>Children’s Day</h2><p lang="ar" dir="rtl">مكتبة الملك فهد الوطنية</p></div><span class="project-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
+</a>
+<a class="project" href="logo-kateb.jpg" data-project="5" data-title="Kateb" data-ar="كاتب وماكتب" aria-label="View Kateb logo presentation">
+  <div class="project-image"><img src="logo-kateb.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="Kateb logo and visual identity presentation"></div>
   <div class="project-info"><div><div class="category">Logo · Media identity</div><h2>Kateb</h2><p lang="ar" dir="rtl">كاتب وماكتب</p></div><span class="project-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
 </a>
-<a class="project" href="logo-diamond-stones.webp" data-project="6" data-title="Diamond Stones" data-ar="مؤسسة الحجار الماسية التجارية" aria-label="View Diamond Stones logo presentation">
-  <div class="project-image"><img src="logo-diamond-stones.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Diamond Stones logo and visual identity presentation"></div>
-  <div class="project-info"><div><div class="category">Logo · Corporate identity</div><h2>Diamond Stones</h2><p lang="ar" dir="rtl">مؤسسة الحجار الماسية التجارية</p></div><span class="project-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
+<a class="project" href="logo-ofoq.jpg" data-project="6" data-title="OFOQ" data-ar="أفق" aria-label="View OFOQ logo presentation">
+  <div class="project-image"><img src="logo-ofoq.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="OFOQ logo and visual identity presentation"></div>
+  <div class="project-info"><div><div class="category">Logo · Visual identity</div><h2>OFOQ</h2><p lang="ar" dir="rtl">أفق</p></div><span class="project-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
+</a>
+<a class="project" href="logo-ghalaty.jpg" data-project="7" data-title="Ghalaty" data-ar="غلطي للعطور الفاخرة" aria-label="View Ghalaty logo presentation">
+  <div class="project-image"><img src="logo-ghalaty.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="Ghalaty logo and visual identity presentation"></div>
+  <div class="project-info"><div><div class="category">Logo · Perfume identity</div><h2>Ghalaty</h2><p lang="ar" dir="rtl">غلطي للعطور الفاخرة</p></div><span class="project-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
+</a>
+<a class="project" href="logo-linakun.jpg" data-project="8" data-title="Linakun" data-ar="لنكن" aria-label="View Linakun logo presentation">
+  <div class="project-image"><img src="logo-linakun.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="Linakun logo and visual identity presentation"></div>
+  <div class="project-info"><div><div class="category">Logo · Environmental identity</div><h2>Linakun</h2><p lang="ar" dir="rtl">لنكن</p></div><span class="project-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
 </a></div>
 </main>
 <footer class="wrap"><div class="foot"><span>© 2026 Ahmed Salah Roshdy</span><a href="index.html#skills">Back to expertise</a></div></footer>
