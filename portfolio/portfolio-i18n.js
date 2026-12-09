@@ -78,7 +78,11 @@
     "Digital advertising": "الإعلان الرقمي",
     "Digital campaigns and visual content.": "حملات رقمية ومحتوى بصري.",
     "View campaign projects": "عرض مشاريع الحملات",
-    "Digital advertising — view one campaign project": "الإعلان الرقمي — عرض مشروع حملة واحد",
+    "Digital advertising — view eight campaign projects": "الإعلان الرقمي — عرض ثمانية مشاريع حملات",
+    "Print and packaging — view six projects": "المطبوعات والتغليف — عرض ستة مشاريع",
+    "Corporate and educational — view 15 mockups": "مؤسسي وتعليمي — عرض 15 موك أب",
+    "View print gallery": "عرض معرض المطبوعات",
+    "View mockup gallery": "عرض معرض الموك أب",
     "Image production": "إنتاج الصور",
     "Photo editing and AI-assisted design.": "معالجة الصور وتصميم بمساعدة الذكاء الاصطناعي.",
     "Print design": "تصميم المطبوعات",
@@ -195,7 +199,7 @@
     /* ---------- digital gallery ---------- */
     "Digital advertising and campaign design by Ahmed Salah Roshdy.": "الإعلان الرقمي وتصميم الحملات لأحمد صلاح رشدي.",
     "← Back to portfolio": "→ العودة إلى ملف الأعمال",
-    "01 project / Digital advertising": "مشروع واحد / الإعلان الرقمي",
+    "8 projects / Digital advertising": "8 مشاريع / الإعلان الرقمي",
     "Campaigns &": "حملات",
     "visual design.": "وتصميم بصري.",
     "Explore selected event branding and advertising campaigns. Open a project and scroll through the complete visual presentation.": "استكشف مختارات من هويات الفعاليات والحملات الإعلانية. افتح مشروعًا ومرّر لاستعراض العرض البصري الكامل.",
@@ -216,7 +220,83 @@
     "Full campaign presentation": "عرض الحملة الكامل",
     "Previous campaign": "الحملة السابقة",
     "Next campaign": "الحملة التالية",
-    "complete campaign presentation": "العرض الكامل للحملة",
+    "complete campaign presentation": "العرض الكامل للمشروع",
+
+    /* ---------- digital gallery — social media ads ---------- */
+    "WRO 2026 event identity in Saudi Arabia": "هوية فعالية WRO 2026 بالسعودية",
+    "International Camel Race identity 2026": "هوية سباق الهجن الدولي 2026",
+    "Saudi National Day designs: Our pride in our nature": "تصاميم اليوم الوطني السعودي: عزنا بطبعنا",
+    "FIRST Robotics League social media designs": "تصاميم السوشيال ميديا لدوري فيرست للروبوتات",
+    "FIRST Saudi robotics design samples": "نماذج تصاميم FIRST السعودية للروبوتات",
+    "Social media campaign — horizontal originals": "حملة سوشيال ميديا — تصاميم أفقية",
+    "Social media campaign — portfolio originals": "حملة سوشيال ميديا — تصاميم أصلية",
+    "WRO 2026 — premium social media originals": "WRO 2026 — تصاميم سوشيال ميديا مميزة",
+    "Robotics competition / Event identity": "مسابقة روبوتات / هوية فعالية",
+    "Sports event / Event identity": "فعالية رياضية / هوية فعالية",
+    "National occasion / Social media": "مناسبة وطنية / سوشيال ميديا",
+    "Robotics league / Social media": "دوري روبوتات / سوشيال ميديا",
+    "Robotics / Design samples": "روبوتات / نماذج تصاميم",
+    "Social media / Campaign designs": "سوشيال ميديا / تصاميم حملات",
+    "WRO 2026 / Premium designs": "WRO 2026 / تصاميم مميزة",
+    "Event visual identity and social media applications for WRO 2026 in Saudi Arabia.": "هوية بصرية للفعالية وتطبيقات سوشيال ميديا لفعالية WRO 2026 في السعودية.",
+    "Visual identity and campaign applications for the International Camel Race 2026.": "هوية بصرية وتطبيقات إعلانية لسباق الهجن الدولي 2026.",
+    "Saudi National Day social media designs celebrating national pride.": "تصاميم سوشيال ميديا لليوم الوطني السعودي تحتفي بالاعتزاز الوطني.",
+    "Social media designs created for the FIRST Robotics League.": "تصاميم سوشيال ميديا لدوري فيرست للروبوتات.",
+    "Selected design samples for FIRST Saudi Arabia robotics programs.": "نماذج مختارة لتصاميم برامج FIRST السعودية للروبوتات.",
+    "Horizontal social media originals from a campaign design collection.": "تصاميم سوشيال ميديا أفقية من مجموعة حملة إعلانية.",
+    "Portfolio collection of social media originals in a vertical layout.": "مجموعة تصاميم سوشيال ميديا أصلية بتنسيق رأسي.",
+    "Premium WRO 2026 social media designs presented in full.": "تصاميم سوشيال ميديا مميزة لفعالية WRO 2026 معروضة كاملة.",
+
+    /* ---------- print gallery ---------- */
+    "6 projects / Print design": "6 مشاريع / تصميم المطبوعات",
+    "Print &": "المطبوعات",
+    "packaging.": "والتغليف.",
+    "Explore print, packaging and identity presentation work. Open a project and scroll through the complete visual presentation.": "استكشف أعمال المطبوعات والتغليف وعروض الهوية. افتح مشروعًا ومرّر لاستعراض العرض البصري الكامل.",
+    "Print, packaging and identity design by Ahmed Salah Roshdy.": "تصميم المطبوعات والتغليف والهوية لأحمد صلاح رشدي.",
+    "Print projects": "مشاريع المطبوعات",
+    "FIRST packaging case study": "دراسة حالة تغليف FIRST",
+    "WEST SOMID print portfolio": "بورتفوليو مطبوعات WEST SOMID",
+    "Catalogs and brochures collection": "مجموعة كتالوجات وبروشورات",
+    "WRO 2026 robotics identity presentation": "عرض هوية WRO 2026 للروبوتات",
+    "Tamayuz corporate identity board": "لوحة هوية تمايز المؤسسية",
+    "Saudi Aviation Exhibition 2026 identity": "هوية معرض الطيران السعودي 2026",
+    "Packaging / Brand applications": "تغليف / تطبيقات العلامة",
+    "Print portfolio / Corporate": "بورتفوليو مطبوعات / مؤسسي",
+    "Print / Editorial design": "مطبوعات / تصميم تحريري",
+    "Identity presentation / Robotics": "عرض هوية / روبوتات",
+    "Corporate identity / Presentation": "هوية مؤسسية / عرض تقديمي",
+    "Event identity / Aviation": "هوية فعالية / طيران",
+    "Packaging system and brand applications created for FIRST.": "نظام تغليف وتطبيقات علامة تم إنشاؤها لـ FIRST.",
+    "Selected print collateral and brand applications for WEST SOMID.": "مختارات من المطبوعات وتطبيقات العلامة لـ WEST SOMID.",
+    "A collection of professional catalogs and brochure layouts.": "مجموعة من الكتالوجات والبروشورات الاحترافية.",
+    "Printed identity presentation for the WRO 2026 robotics event.": "عرض هوية مطبوع لفعالية WRO 2026 للروبوتات.",
+    "Corporate identity presentation board for Tamayuz.": "لوحة عرض الهوية المؤسسية لتمايز.",
+    "Visual identity for the Saudi Aviation Exhibition 2026.": "هوية بصرية لمعرض الطيران السعودي 2026.",
+
+    /* ---------- mockup gallery ---------- */
+    "15 mockups / Corporate & educational": "15 موك أب / مؤسسي وتعليمي",
+    "Corporate &": "مؤسسي",
+    "educational mockups.": "وتعليمي — موك أب.",
+    "Selected corporate and educational presentations and mockup visuals. Open a project and scroll through the complete presentation.": "مختارات من العروض والموك أب لمشاريع مؤسسية وتعليمية. افتح مشروعًا ومرّر لاستعراض العرض الكامل.",
+    "Corporate and educational mockup presentations by Ahmed Salah Roshdy.": "عروض موك أب مؤسسية وتعليمية لأحمد صلاح رشدي.",
+    "Mockup projects": "مشاريع الموك أب",
+    "Corporate & educational / Mockup": "مؤسسي وتعليمي / موك أب",
+    "Mockup presentation for corporate and educational projects.": "عرض موك أب لمشاريع مؤسسية وتعليمية.",
+    "Mockup 01": "موك أب 01",
+    "Mockup 02": "موك أب 02",
+    "Mockup 03": "موك أب 03",
+    "Mockup 04": "موك أب 04",
+    "Mockup 05": "موك أب 05",
+    "Mockup 06": "موك أب 06",
+    "Mockup 07": "موك أب 07",
+    "Mockup 08": "موك أب 08",
+    "Mockup 09": "موك أب 09",
+    "Mockup 10": "موك أب 10",
+    "Mockup 11": "موك أب 11",
+    "Mockup 12": "موك أب 12",
+    "Mockup 13": "موك أب 13",
+    "Mockup 14": "موك أب 14",
+    "Mockup 15": "موك أب 15",
 
     /* ---------- reusable fragments ---------- */
     "View": "عرض",
@@ -253,6 +333,18 @@
       ar: {
         title: "الإعلان الرقمي — أحمد صلاح رشدي",
         description: "الإعلان الرقمي وتصميم الحملات لأحمد صلاح رشدي."
+      }
+    },
+    print: {
+      ar: {
+        title: "المطبوعات والتغليف — أحمد صلاح رشدي",
+        description: "تصميم المطبوعات والتغليف والهوية لأحمد صلاح رشدي."
+      }
+    },
+    mockups: {
+      ar: {
+        title: "الموك أب — أحمد صلاح رشدي",
+        description: "عروض موك أب مؤسسية وتعليمية لأحمد صلاح رشدي."
       }
     }
   };
@@ -345,6 +437,8 @@
     if (file.indexOf("logos") === 0) return "logos";
     if (file.indexOf("motion") === 0) return "motion";
     if (file.indexOf("digital") === 0) return "digital";
+    if (file.indexOf("print") === 0) return "print";
+    if (file.indexOf("mockups") === 0) return "mockups";
     return "index";
   })();
 
