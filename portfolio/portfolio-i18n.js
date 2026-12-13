@@ -33,13 +33,16 @@
     "Languages": "اللغات",
 
     /* ---------- main page: hero ---------- */
-    "Creative professional · Portfolio": "محترف إبداعي · ملف أعمال",
+    "Professional Summary": "الملخص المهني",
     "Graphic Designer &": "مصمم جرافيك",
     "Motion Graphics Designer": "ومصمم موشن جرافيك",
-    "Graphic Designer and Motion Graphics Designer with 10 years of experience in Saudi Arabia and Egypt. Specializing in visual identities, advertising campaigns, digital content and video production using Adobe Creative Cloud for educational and institutional projects": "مصمم جرافيك وموشن جرافيك بخبرة 10 سنوات في المملكة العربية السعودية ومصر. متخصص في الهويات البصرية والحملات الإعلانية والمحتوى الرقمي وإنتاج الفيديو باستخدام Adobe Creative Cloud لمشاريع تعليمية ومؤسسية",
+    "Graphic Designer and Motion Graphics Designer with 10 years of professional experience across Saudi Arabia and Egypt, specializing in brand identity, motion graphics, video production, visual communication, digital advertising and print design. Delivered 1,254 designs and videos, contributed to 8 advertising campaigns and produced visual assets for 11 organizations and initiatives. Proficient in Adobe Creative Cloud (Photoshop, Illustrator, InDesign, After Effects, Premiere Pro) and Microsoft PowerPoint and Word. Based in Riyadh, Saudi Arabia.": "مصمم جرافيك وموشن جرافيك بخبرة مهنية 10 سنوات في السعودية ومصر، متخصص في الهوية البصرية والموشن جرافيك وإنتاج الفيديو والتواصل البصري والإعلان الرقمي وتصميم المطبوعات. سلّم 1,254 تصميمًا وفيديو، وشارك في 8 حملات إعلانية، وأنتج أصولًا بصرية لـ 11 جهة ومبادرة. يتقن Adobe Creative Cloud (Photoshop وIllustrator وInDesign وAfter Effects وPremiere Pro) وMicrosoft PowerPoint وWord. مقيم في الرياض، المملكة العربية السعودية.",
     "Riyadh, Saudi Arabia": "الرياض، المملكة العربية السعودية",
     "Get in touch ↗": "تواصل معي ↗",
-    "Save CV as PDF ↓": "حفظ السيرة PDF ↓",
+    "ATS Resume (PDF) ↓": "السيرة المتوافقة مع ATS (PDF) ↓",
+    "ATS Resume (Word) ↓": "السيرة المتوافقة مع ATS (Word) ↓",
+    "ATS-friendly versions: plain single-column files with selectable text.": "نسخ متوافقة مع أنظمة تتبع المتقدمين: ملفات بعمود واحد ونص قابل للتحديد.",
+    "Print / Save designed CV ↗": "طباعة / حفظ السيرة المصممة ↗",
     "LinkedIn ↗": "لينكدإن ↗",
     "DESIGN · MOTION": "تصميم · موشن",
     "CREATE": "ابتكر",
@@ -52,22 +55,22 @@
     "Organizations & initiatives": "جهات ومبادرات",
 
     /* ---------- main page: experience ---------- */
-    "01 / CAREER": "01 / المسيرة المهنية",
-    "Professional experience": "الخبرة المهنية",
+    "01 / WORK EXPERIENCE": "01 / الخبرة العملية",
+    "Work Experience": "الخبرة العملية",
     "Creative production for education, advertising and institutional communications in Saudi Arabia and Egypt": "إنتاج إبداعي للتعليم والإعلان والاتصالات المؤسسية في السعودية ومصر",
     "2026 — Present": "2026 — حتى الآن",
     "Graphic Designer": "مصمم جرافيك",
-    "Developed visual content, motion graphics and video for 3 educational areas: learning platforms, courses and training programs": "طوّرت محتوى بصريًا وموشن جرافيك وفيديو لثلاثة مجالات تعليمية: منصات التعلم والدورات والبرامج التدريبية",
-    "Designed 4 types of assets: digital advertisements, social media content, presentations and corporate reports": "صممت أربعة أنواع من الأصول: الإعلانات الرقمية ومحتوى وسائل التواصل والعروض التقديمية والتقارير المؤسسية",
-    "Integrated AI tools into graphic design and creative production workflows": "دمجت أدوات الذكاء الاصطناعي في سير عمل التصميم الجرافيكي والإنتاج الإبداعي",
+    "Develop visual content, motion graphics and video for 3 educational areas: learning platforms, courses and training programs": "تطوير محتوى بصري وموشن جرافيك وفيديو لثلاثة مجالات تعليمية: منصات التعلم والدورات والبرامج التدريبية",
+    "Design 4 types of assets: digital advertisements, social media content, presentations and corporate reports": "تصميم أربعة أنواع من الأصول: الإعلانات الرقمية ومحتوى وسائل التواصل والعروض التقديمية والتقارير المؤسسية",
+    "Integrate AI tools into graphic design and creative production workflows": "دمج أدوات الذكاء الاصطناعي في سير عمل التصميم الجرافيكي والإنتاج الإبداعي",
     "Previous experience": "الخبرة السابقة",
     "Earlier professional roles": "أدوار مهنية سابقة",
     "Saudi Arabia": "السعودية",
     "Egypt": "مصر",
 
     /* ---------- main page: expertise ---------- */
-    "02 / CAPABILITIES": "02 / القدرات",
-    "Creative expertise": "الخبرات الإبداعية",
+    "02 / TECHNICAL SKILLS": "02 / المهارات التقنية",
+    "Technical Skills": "المهارات التقنية",
     "From concept development to polished visual deliverables across digital, motion and print": "من تطوير الفكرة إلى مخرجات بصرية متقنة عبر الرقمي والموشن والمطبوع",
     "Brand & identity": "العلامة والهوية",
     "Brand identity, logo design and typography": "هوية العلامة وتصميم الشعار والخطوط",
@@ -78,7 +81,7 @@
     "View video gallery": "عرض معرض الفيديو",
     "Motion and video — view 17 video projects": "الموشن والفيديو — عرض 17 مشروع فيديو",
     "Digital advertising": "الإعلان الرقمي",
-    "Digital campaigns and visual content": "حملات رقمية ومحتوى بصري",
+    "Digital campaigns, social media design and visual content": "حملات رقمية وتصميم لوسائل التواصل ومحتوى بصري",
     "View campaign projects": "عرض مشاريع الحملات",
     "Digital advertising — view eight campaign projects": "الإعلان الرقمي — عرض ثمانية مشاريع حملات",
     "Print and packaging — view seven projects": "المطبوعات والتغليف — عرض سبعة مشاريع",
@@ -91,11 +94,11 @@
     "Print-ready artwork, layout and prepress": "ملفات جاهزة للطباعة وتنسيق وإعداد ما قبل الطباعة",
     "Corporate & educational": "مؤسسي وتعليمي",
     "Presentations, reports and learning content": "عروض تقديمية وتقارير ومحتوى تعليمي",
-    "Software & tools": "البرامج والأدوات",
+    "Software Skills": "مهارات البرامج",
 
     /* ---------- main page: clients ---------- */
-    "03 / COLLABORATIONS": "03 / التعاون",
-    "Selected clients & projects": "عملاء ومشاريع مختارة",
+    "03 / KEY PROJECTS & CLIENTS": "03 / المشاريع والعملاء",
+    "Key Projects & Clients": "المشاريع والعملاء",
     "Organizations and initiatives for which Ahmed has created visual assets in Saudi Arabia": "جهات ومبادرات أنشأ لها أحمد أصولًا بصرية في المملكة العربية السعودية",
     "Ministry of Environment, Water and Agriculture": "وزارة البيئة والمياه والزراعة",
     "Ministry of Municipalities and Housing": "وزارة البلديات والإسكان",
@@ -110,8 +113,8 @@
     "National Center for Vegetation Cover Development and Combating Desertification": "المركز الوطني لتنمية الغطاء النباتي ومكافحة التصحر",
 
     /* ---------- main page: education ---------- */
-    "04 / QUALIFICATIONS": "04 / المؤهلات",
-    "Education & certifications": "التعليم والشهادات",
+    "04 / EDUCATION & CERTIFICATIONS": "04 / التعليم والشهادات",
+    "Education & Certifications": "التعليم والشهادات",
     "Higher Institute of Applied Arts": "المعهد العالي للفنون التطبيقية",
     "Graphic Design and Advertising Arts": "تصميم الجرافيك وفنون الإعلان",
     "Very Good": "جيد جدًا",
@@ -125,12 +128,13 @@
     "Good": "جيد",
 
     /* ---------- main page: contact ---------- */
-    "05 / CONTACT": "05 / التواصل",
+    "05 / CONTACT INFORMATION": "05 / معلومات التواصل",
     "Let's create": "لنصنع",
     "something": "شيئًا مميزًا",
     "Get in touch for graphic design, motion graphics and visual communication enquiries": "تواصل معي لاستفسارات التصميم الجرافيكي والموشن جرافيك والتواصل البصري",
     "Email": "البريد الإلكتروني",
     "Phone": "الهاتف",
+    "Portfolio": "ملف الأعمال",
 
     /* ---------- logos gallery ---------- */
     "Logo and visual identity gallery": "معرض الشعارات والهوية البصرية",
@@ -383,10 +387,10 @@
   var META = {
     index: {
       ar: {
-        title: "أحمد صلاح رشدي — مصمم جرافيك وموشن",
-        description: "أحمد صلاح رشدي — مصمم جرافيك وموشن جرافيك بخبرة 10 سنوات في السعودية ومصر.",
-        ogTitle: "أحمد صلاح رشدي | ملف أعمال إبداعي",
-        ogDescription: "تصميم جرافيك وهوية بصرية وحملات رقمية وموشن جرافيك."
+        title: "أحمد صلاح رشدي — مصمم جرافيك وموشن جرافيك | الرياض",
+        description: "أحمد صلاح رشدي، مصمم جرافيك وموشن جرافيك في الرياض، بخبرة 10 سنوات في الهوية البصرية والتواصل البصري والإعلان الرقمي وتصميم المطبوعات وإنتاج الفيديو.",
+        ogTitle: "أحمد صلاح رشدي | مصمم جرافيك وموشن جرافيك",
+        ogDescription: "ملف أعمال أحمد صلاح رشدي: هوية بصرية وتواصل بصري وحملات رقمية ومطبوعات وموشن جرافيك في السعودية."
       }
     },
     logos: {
