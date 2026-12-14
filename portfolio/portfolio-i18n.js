@@ -118,7 +118,6 @@
     "FIRST Saudi": "FIRST السعودية",
     "Ma’aden": "معادن",
     "Tamayuz Business Solutions": "تميز لحلول الأعمال",
-    "Al Fanniyat Center": "مركز الفنيات",
 
     /* ---------- main page: education ---------- */
     "04 / EDUCATION & CERTIFICATIONS": "04 / التعليم والشهادات",
@@ -203,10 +202,9 @@
     "Filter by video format": "تصفية حسب صيغة الفيديو",
     "Motion and video projects": "مشاريع الموشن والفيديو",
     "Video project": "مشروع فيديو",
-    "Video couldn't load. Try opening it directly below": "تعذّر تحميل الفيديو. جرّب فتحه مباشرة أدناه",
+    "Video couldn't load. Please try again": "تعذّر تحميل الفيديو. حاول مرة أخرى",
     "← Previous": "→ السابق",
     "Next →": "التالي ←",
-    "Open video directly": "فتح الفيديو مباشرة",
     "Close video player": "إغلاق مشغل الفيديو",
     "Project video": "فيديو المشروع",
     "Previous video": "الفيديو السابق",
