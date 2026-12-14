@@ -67,6 +67,9 @@ $body += New-Para 'Contact' (New-Run ('Portfolio: ' + $d.portfolio))
 $body += New-Para 'Heading1' (New-Run 'Professional Summary')
 $body += New-Para 'Normal' (New-Run $d.summary)
 
+$body += New-Para 'Heading1' (New-Run 'Key Achievements')
+foreach ($ach in @($d.keyAchievements)) { $body += New-Bullet $ach }
+
 $body += New-Para 'Heading1' (New-Run 'Work Experience')
 foreach ($job in @($d.experience)) {
   $body += New-Para 'Normal' ((New-Run $job.company $true) + (New-Run ($emdash + ' ' + $job.jobTitle)))
@@ -234,15 +237,15 @@ $html += @'
 <style>
 @page{size:A4;margin:10mm 12mm}
 html,body{margin:0;padding:0;background:#fff;color:#111}
-body{font-family:Arial,Helvetica,sans-serif;font-size:10pt;line-height:1.34}
+body{font-family:Arial,Helvetica,sans-serif;font-size:10pt;line-height:1.26}
 h1{font-size:19pt;line-height:1.1;margin:0 0 2pt;letter-spacing:.2pt}
 .role{font-size:11pt;font-weight:700;margin:0 0 2pt}
 .contact{font-size:9pt;line-height:1.45;margin:0 0 1pt;color:#222}
-h2{font-size:10.5pt;text-transform:uppercase;letter-spacing:.5pt;margin:10pt 0 3pt;padding-bottom:1.5pt;border-bottom:1px solid #888;break-after:avoid}
-h3{font-size:10pt;margin:6pt 0 1pt;break-after:avoid}
-p{margin:0 0 3pt}
-ul{margin:0 0 3pt 14pt;padding:0}
-li{margin:0 0 1.5pt;padding-left:1pt}
+h2{font-size:10.5pt;text-transform:uppercase;letter-spacing:.5pt;margin:7pt 0 3pt;padding-bottom:1.5pt;border-bottom:1px solid #888;break-after:avoid}
+h3{font-size:10pt;margin:5pt 0 1pt;break-after:avoid}
+p{margin:0 0 2pt}
+ul{margin:0 0 2pt 14pt;padding:0}
+li{margin:0 0 1pt;padding-left:1pt}
 .meta{font-size:9pt;color:#444;margin:0 0 2pt}
 a{color:inherit;text-decoration:none}
 strong{font-weight:700}
@@ -257,6 +260,9 @@ $html += '<p class="contact"><a href="' + (HtmlEscape $d.portfolio) + '">Portfol
 
 $html += H2 'Professional Summary'
 $html += P $d.summary
+
+$html += H2 'Key Achievements'
+$html += Bullets $d.keyAchievements
 
 $html += H2 'Work Experience'
 foreach ($job in @($d.experience)) {

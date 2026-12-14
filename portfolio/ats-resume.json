@@ -6,39 +6,45 @@
   "phone": "+966 57 086 2541",
   "linkedin": "https://www.linkedin.com/in/ahmed-salah-16a782193/",
   "portfolio": "https://ahmed-salah-roshdy.github.io/portfolio/",
-  "summary": "Graphic Designer and Motion Graphics Designer with 10 years of professional experience across Saudi Arabia and Egypt, specializing in brand identity, motion graphics, video production, visual communication, digital advertising and print design. Delivered 1,254 designs and videos, contributed to 8 advertising campaigns and produced visual assets for 11 organizations and initiatives. Proficient in Adobe Creative Cloud (Photoshop, Illustrator, InDesign, After Effects, Premiere Pro) and Microsoft PowerPoint and Word. Based in Riyadh, Saudi Arabia.",
+  "summary": "Graphic Designer, Motion Graphics Designer and Design Manager with professional experience in Saudi Arabia and Egypt since 2018. Experienced in brand identity, advertising campaigns, visual communication, digital content and video production for educational and institutional projects. Proficient in Adobe Creative Cloud, print design, prepress and AI-assisted creative workflows.",
+  "keyAchievements": [
+    "Delivered 1,254 graphic designs and videos throughout the professional career.",
+    "Executed 8 advertising campaigns and developed brand-aligned visual assets.",
+    "Created visual assets for 11 organizations and initiatives in Saudi Arabia."
+  ],
   "experience": [
     {
       "company": "Qudratech Educational Company",
-      "jobTitle": "Graphic Designer",
-      "dates": "2026 – Present",
+      "jobTitle": "Design Manager",
+      "dates": "January 2026 – February 2027",
       "bullets": [
-        "Develop visual content, motion graphics and video for 3 educational areas: learning platforms, courses and training programs.",
-        "Design 4 types of assets: digital advertisements, social media content, presentations and corporate reports.",
-        "Integrate AI tools into graphic design and creative production workflows."
+        "Developed visual content, motion graphics and video for 3 educational areas: learning platforms, courses and training programs.",
+        "Designed 4 types of visual assets: digital advertisements, social media content, presentations and corporate reports.",
+        "Integrated AI tools into graphic design and creative production workflows."
       ]
     }
   ],
   "earlierRoles": {
-    "heading": "Earlier Professional Roles",
+    "heading": "Previous Experience",
     "items": [
-      "Mumakinat Business Services — Saudi Arabia",
-      "Pixel Advertising — Egypt",
-      "Copy Express Printing — Egypt"
+      "Tamayuz Business Solutions, Saudi Arabia — Design Manager, January 2025 – January 2026",
+      "Mumakinat Business Services, Saudi Arabia — Design Manager, November 2023 – November 2024",
+      "Copy Express Printing, Egypt — Graphic Designer, March 2020 – September 2023",
+      "Pixel Advertising, Egypt — Graphic Designer, January 2018 – February 2020"
     ]
   },
   "technicalSkills": [
     {
-      "label": "Design",
-      "items": "Graphic Design, Brand Identity, Logo Design, Typography, Visual Communication, Print Design, Prepress, Layout Design"
+      "label": "Design & Communication",
+      "items": "Design Management, Graphic Design, Brand Identity, Logo Design, Visual Communication, Brand Consistency, Digital Advertising, Social Media Design, Typography, Photo Editing, Print Design, Prepress, Presentation Design"
     },
     {
-      "label": "Motion & Digital",
-      "items": "Motion Graphics, Video Editing, Visual Effects (VFX), Digital Advertising, Social Media Design, Presentation Design, AI-Assisted Design Workflows"
+      "label": "Motion & Production",
+      "items": "Motion Graphics, Video Production, Video Editing, Visual Effects (VFX), AI-Assisted Design"
     }
   ],
-  "softwareSkills": "Adobe Photoshop, Adobe Illustrator, Adobe InDesign, Adobe After Effects, Adobe Premiere Pro, Microsoft PowerPoint, Microsoft Word",
-  "clients": "Ministry of Environment, Water and Agriculture; Ministry of Municipalities and Housing; National Center for Environmental Compliance; Mawhiba; Shaqra University; Najran University; WRO Saudi; FIRST Saudi; Ma’aden; Tamayuz Business Solutions; National Center for Vegetation Cover Development and Combating Desertification",
+  "softwareSkills": "Adobe Photoshop, Adobe Illustrator, Adobe InDesign, Adobe After Effects, Adobe Premiere Pro, Adobe Creative Cloud, Microsoft PowerPoint, Microsoft Word",
+  "clients": "Ministry of Environment, Water and Agriculture; Ministry of Municipalities and Housing; National Center for Environmental Monitoring; Mawhiba; Shaqra University; Najran University; WRO Saudi; FIRST Saudi; Ma’aden; Tamayuz Business Solutions; Al Fanniyat Center",
   "clientsNote": "Delivered visual identity, digital advertising, motion graphics, print and presentation assets for these organizations and initiatives across Saudi Arabia.",
   "education": [
     {
