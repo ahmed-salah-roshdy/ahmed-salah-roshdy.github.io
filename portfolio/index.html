@@ -272,8 +272,25 @@ section.content{padding:75px 0;border-bottom:1px solid var(--line)}.section-top{
 .gallery-cta{display:flex;align-items:center;gap:9px;color:#a4e2eb;font-size:12px;font-weight:700;margin-top:auto;padding-top:14px}
 .gallery-cta svg{margin-left:auto}
 .gallery-count{border:1px solid #66c1d14d;background:#66c1d111;border-radius:999px;padding:2px 7px;font-size:10px;line-height:1.4}
+.skills-ticker{display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(140deg,#172a3b,#151625);padding:12px 18px;margin-top:26px;overflow:hidden}
+html[dir="rtl"] .skills-ticker{--t-from:52px;--t-to:-52px}
+html[dir="ltr"] .skills-ticker{--t-from:-52px;--t-to:52px}
+.ticker-window{flex:1;min-width:0;overflow:hidden}
+.ticker-text{display:flex;flex-direction:column;gap:12px;width:100%;font-size:15px;line-height:1.45;color:var(--white);will-change:transform,opacity}
+.ticker-text .t-title{font-size:17px;font-weight:800;line-height:1.35}
+.t-cards{display:flex;gap:14px;width:100%;min-width:0}
+.t-card{display:flex;flex-direction:column;gap:6px;flex:1 1 0;min-width:0;text-decoration:none;color:inherit}
+.ticker-text .t-thumb{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top center}
+.t-media{position:relative;display:block;border-radius:12px;overflow:hidden;background:#0b0c15}
+.t-media::after{content:"";position:absolute;left:0;right:0;bottom:0;height:55%;background:linear-gradient(to top,rgba(21,22,37,.94),rgba(21,22,37,0));pointer-events:none}
+.t-media .t-card-title{position:absolute;z-index:1;inset-inline-start:11px;inset-inline-end:11px;bottom:9px;font-size:11px;font-weight:800;line-height:1.3;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.55)}
+.t-card-detail{font-size:11.5px;color:var(--muted);line-height:1.45;min-height:33px}
+.ticker-text.run{animation:tickerCycle 2s ease forwards}
+@keyframes tickerCycle{0%{transform:translateX(var(--t-from));opacity:0}16%{transform:translateX(0);opacity:1}84%{transform:translateX(0);opacity:1}100%{transform:translateX(var(--t-to));opacity:0}}
 }
-@media print{.gallery-cta{display:none}}
+@media screen and (prefers-reduced-motion:reduce){.ticker-text.run{animation:none}}
+@media screen and (max-width:620px){.skills-ticker{gap:9px;padding:12px 13px;margin-top:20px}.ticker-text{gap:10px;font-size:13px}.ticker-text .t-title{font-size:15px}.t-cards{flex-wrap:wrap}.t-card{flex:1 1 140px}.ticker-text .t-thumb{aspect-ratio:1/1}.t-media .t-card-title{font-size:11px}.t-card-detail{font-size:10.5px}}
+@media print{.gallery-cta{display:none}.skills-ticker{display:none!important}}
 </style>
 <link rel="stylesheet" href="./portfolio-i18n.css?v=10">
 <script src="./portfolio-i18n.js?v=13"></script>
@@ -312,6 +329,7 @@ section.content{padding:75px 0;border-bottom:1px solid var(--line)}.section-top{
 <div class="stat"><strong>8</strong><span>Advertising campaigns</span></div>
 <div class="stat"><strong>10</strong><span>Organizations &amp; initiatives</span></div>
 </div>
+<div class="skills-ticker"><span class="ticker-window"><span class="ticker-text run" id="ticker-text"><strong class="t-title">Brand &amp; identity</strong><span class="t-cards"><a class="t-card" href="logos.html" aria-label="Brand &amp; identity: NIS"><span class="t-media"><img class="t-thumb" src="logo-nis.jpg" alt=""><strong class="t-card-title">NIS</strong></span><span class="t-card-detail">Logo · Business identity</span></a><a class="t-card" href="logos.html" aria-label="Brand &amp; identity: Al Mumar"><span class="t-media"><img class="t-thumb" src="logo-al-mumar.jpg" alt=""><strong class="t-card-title">Al Mumar</strong></span><span class="t-card-detail">Logo · Engineering identity</span></a><a class="t-card" href="logos.html" aria-label="Brand &amp; identity: ENV.BIO"><span class="t-media"><img class="t-thumb" src="logo-env-bio.jpg" alt=""><strong class="t-card-title">ENV.BIO</strong></span><span class="t-card-detail">Logo · Environmental identity</span></a></span></span></span></div>
 <section class="content" id="experience">
 <header class="section-top"><div><span class="num">01 / WORK EXPERIENCE</span><h2>Work Experience</h2></div><p>Creative production for education, advertising and institutional communications in Saudi Arabia and Egypt</p></header>
 <div class="workgrid"><article class="panel current"><small>January 2026 — February 2027</small><h3>Qudratech Educational Company</h3><p class="sub">Design Manager</p><ul class="bullets"><li>Developed visual content, motion graphics and video for 3 educational areas: learning platforms, courses and training programs</li><li>Designed 4 types of visual assets: digital advertisements, social media content, presentations and corporate reports</li><li>Integrated AI tools into graphic design and creative production workflows</li></ul></article>
@@ -371,6 +389,40 @@ menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
 document.querySelectorAll('[data-print]').forEach(button=>button.addEventListener('click',()=>window.print()));
 document.getElementById('year').textContent=new Date().getFullYear();
+(()=>{const wrap=document.querySelector('.skills-ticker');if(!wrap)return;const txt=wrap.querySelector('.ticker-text'),titleEl=wrap.querySelector('.t-title'),cardEls=[...wrap.querySelectorAll('.t-card')];
+const ITEMS=[
+{skillEn:'Brand & identity',skillAr:'العلامة والهوية',href:'logos.html',cards:[
+{img:'logo-nis.jpg',enT:'NIS',enD:'Logo · Business identity',arT:'NIS لحلول الأعمال',arD:'شعار · هوية أعمال'},
+{img:'logo-al-mumar.jpg',enT:'Al Mumar',enD:'Logo · Engineering identity',arT:'منهج المعمار للاستشارات الهندسية',arD:'شعار · هوية هندسية'},
+{img:'logo-env-bio.jpg',enT:'ENV.BIO',enD:'Logo · Environmental identity',arT:'بيئي وحيوي',arD:'شعار · هوية بيئية'}]},
+{skillEn:'Motion & video',skillAr:'الموشن والفيديو',href:'motion.html',cards:[
+{img:'motion-10.webp',enT:'Robotics in nature',enD:'Cinematic storytelling · 0:52',arT:'الروبوتات في الطبيعة',arD:'سرد سينمائي · 0:52'},
+{img:'motion-06.webp',enT:'Robotics character animation',enD:'3D motion graphics · 1:04',arT:'تحريك شخصية روبوت',arD:'موشن جرافيك ثلاثي الأبعاد · 1:04'},
+{img:'motion-02.webp',enT:'Heritage meets technology',enD:'Cinematic storytelling · 0:46',arT:'حين يلتقي التراث بالتقنية',arD:'سرد سينمائي · 0:46'}]},
+{skillEn:'Digital advertising',skillAr:'الإعلان الرقمي',href:'digital.html',cards:[
+{img:'ad-social-campaigns-overview.jpg',enT:'Social media campaigns for WRO and FIRST',enD:'Campaigns and visual content for WRO, FIRST and educational programs',arT:'حملات سوشيال ميديا لـ WRO وFIRST',arD:'حملات ومحتوى بصري لـ WRO وFIRST والبرامج التعليمية'},
+{img:'ad-wro-event-identity.jpg',enT:'WRO Event Identity',enD:'Event branding and visual applications for WRO Saudi Arabia',arT:'هوية فعالية WRO',arD:'هوية بصرية وتطبيقات فعالية لـ WRO السعودية'},
+{img:'ad-saudi-national-day-campaign.jpg',enT:'Saudi National Day social media campaign',enD:'A celebratory social media campaign built around Saudi identity and heritage',arT:'حملة سوشيال ميديا لليوم الوطني السعودي',arD:'حملة سوشيال ميديا احتفالية مبنية على الهوية والتراث السعودي'}]},
+{skillEn:'Print design',skillAr:'تصميم المطبوعات',href:'print.html',cards:[
+{img:'print-first-packaging.jpg',enT:'FIRST Saudi Arabia packaging design',enD:'Packaging and welcome experience for FIRST Saudi Arabia robotics kits',arT:'تصميم تغليف FIRST السعودية',arD:'تجربة تغليف واستقبال لأطقم روبوتات FIRST السعودية'},
+{img:'print-west-somid.jpg',enT:'WEST SOMID real estate identity',enD:'Complete corporate identity and stationery system for WEST SOMID',arT:'هوية WEST SOMID العقارية',arD:'هوية مؤسسية ونظام مطبوعات مكتبية متكامل لـ WEST SOMID'},
+{img:'print-brochures.jpg',enT:'Brochure and publication design',enD:'Corporate brochures, company profiles and publication covers',arT:'تصميم البروشورات والمطبوعات',arD:'بروشورات مؤسسية وملفات تعريفية وأغلفة إصدارات'}]},
+{skillEn:'Corporate & educational',skillAr:'مؤسسي وتعليمي',href:'mockups.html',cards:[
+{img:'mockup-01.webp',enT:'Mockup 01',enD:'Mockup presentation for corporate and educational projects',arT:'موك أب 01',arD:'عرض موك أب لمشاريع مؤسسية وتعليمية'},
+{img:'mockup-02.webp',enT:'Mockup 02',enD:'Mockup presentation for corporate and educational projects',arT:'موك أب 02',arD:'عرض موك أب لمشاريع مؤسسية وتعليمية'},
+{img:'mockup-03.webp',enT:'Mockup 03',enD:'Mockup presentation for corporate and educational projects',arT:'موك أب 03',arD:'عرض موك أب لمشاريع مؤسسية وتعليمية'}]}];
+ITEMS.forEach(it=>it.cards.forEach(c=>{const pre=new Image();pre.src=c.img;}));
+let i=0,timer=null;
+function render(){const item=ITEMS[i],ar=document.documentElement.lang==='ar';titleEl.textContent=ar?item.skillAr:item.skillEn;cardEls.forEach((el,k)=>{const c=item.cards[k];if(!c)return;const im=el.querySelector('.t-thumb');if(im.getAttribute('src')!==c.img){im.src=c.img;}el.setAttribute('href',item.href);el.setAttribute('aria-label',(ar?item.skillAr:item.skillEn)+': '+(ar?c.arT:c.enT));el.querySelector('.t-card-title').textContent=ar?c.arT:c.enT;el.querySelector('.t-card-detail').textContent=ar?c.arD:c.enD;});}
+function play(){txt.classList.remove('run');void txt.offsetWidth;render();txt.classList.add('run');}
+function stop(){if(timer){clearInterval(timer);timer=null;}}
+function start(){stop();timer=setInterval(()=>{i=(i+1)%ITEMS.length;play();},2000);}
+render();txt.classList.add('run');start();
+wrap.addEventListener('mouseenter',stop);wrap.addEventListener('mouseleave',start);
+wrap.addEventListener('focusin',stop);wrap.addEventListener('focusout',e=>{if(!wrap.contains(e.relatedTarget)){start();}});
+document.addEventListener('portfolio:languagechange',render);
+document.addEventListener('visibilitychange',()=>{if(document.hidden){stop();}else{start();}});
+})();
 </script>
 </body>
 </html>
