@@ -175,6 +175,15 @@ section.content{padding:75px 0;border-bottom:1px solid var(--line)}.section-top{
  .skillcard:hover{transform:translateY(-3px);border-color:#66c1d1;box-shadow:0 10px 32px #0004}
  .skillcard h3{font-size:20px;margin-top:19px}
  .skillcard p{font-size:14px}
+ .capabilities{margin-top:28px}
+ .capabilities .num{color:#9bdde8}
+ .capgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 30px;border-top:1px solid #303247;margin-top:14px}
+ .capitem{display:flex;gap:15px;padding:17px 2px;border-bottom:1px solid #242534}
+ .capitem .capnum{flex:none;font:700 12px Arial,sans-serif;color:#9bdde8;letter-spacing:1.2px;padding-top:3px}
+ .capitem h3{margin:0 0 4px;font-size:15px;color:#f3f3fb;letter-spacing:-.2px}
+ .capitem p{margin:0;font-size:13px;line-height:1.55;color:#b7bdd0}
+ @media screen and (max-width:620px){.capgrid{grid-template-columns:1fr}.capitem h3{font-size:14px}.capitem p{font-size:12px}}
+ @media print{.capgrid{grid-template-columns:repeat(2,1fr)}.capitem{border-color:#ccc;break-inside:avoid}.capitem h3{color:#1d241f}.capitem p{color:#444}.capitem .capnum{color:#344b32}}
  .toolbox{background:#111420;padding:26px}
  .tool{background:#1c2032;border:1px solid #34364b;border-radius:9px;color:#edeef9}
  .tool .appicon{border-radius:6px}
@@ -203,7 +212,7 @@ section.content{padding:75px 0;border-bottom:1px solid var(--line)}.section-top{
  .hero-inner{gap:40px;min-height:500px}
  .hero h1{font-size:clamp(54px,8vw,93px)}
  .hero-visual{max-width:330px}
- .nav a{padding:7px 12px}
+ .nav a{padding:7px 9px;white-space:nowrap}
  .clients{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media screen and (max-width:850px){
@@ -293,14 +302,14 @@ html[dir="ltr"] .skills-ticker{--t-from:-52px;--t-to:52px}
 @media print{.gallery-cta{display:none}.skills-ticker{display:none!important}}
 </style>
 <link rel="stylesheet" href="./portfolio-i18n.css?v=10">
-<script src="./portfolio-i18n.js?v=13"></script>
+<script src="./portfolio-i18n.js?v=17"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="topbar"><div class="wrap navrow">
 <a href="#main" class="mark"><span class="logo">AS.</span><span>AHMED SALAH</span></a>
 <button class="btn mobile-toggle" aria-expanded="false" aria-controls="navigation" type="button">Menu ☰</button>
-<nav id="navigation" class="nav" aria-label="Main navigation"><a href="#experience">Experience</a><a href="#skills">Expertise</a><a href="#clients">Clients</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<nav id="navigation" class="nav" aria-label="Main navigation"><a href="#experience">Experience</a><a href="#skills">Profile</a><a href="#capabilities">Skills</a><a href="#clients">Clients</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
 <button type="button" class="btn" data-print>Print / Save CV ↗</button>
 </div></header>
 <main id="main" class="wrap">
@@ -333,10 +342,10 @@ html[dir="ltr"] .skills-ticker{--t-from:-52px;--t-to:52px}
 <section class="content" id="experience">
 <header class="section-top"><div><span class="num">01 / WORK EXPERIENCE</span><h2>Work Experience</h2></div><p>Creative production for education, advertising and institutional communications in Saudi Arabia and Egypt</p></header>
 <div class="workgrid"><article class="panel current"><small>January 2026 — February 2027</small><h3>Qudratech Educational Company</h3><p class="sub">Design Manager</p><ul class="bullets"><li>Developed visual content, motion graphics and video for 3 educational areas: learning platforms, courses and training programs</li><li>Designed 4 types of visual assets: digital advertisements, social media content, presentations and corporate reports</li><li>Integrated AI tools into graphic design and creative production workflows</li></ul></article>
-<article class="panel"><small>Previous experience</small><h3>Earlier professional roles</h3><ul class="previous"><li><b>Tamayuz Business Solutions</b><span>Design Manager</span><span class="loc">Saudi Arabia</span><span class="dates">January 2025 — January 2026</span></li><li><b>Mumakinat Business Services</b><span>Design Manager</span><span class="loc">Saudi Arabia</span><span class="dates">November 2023 — November 2024</span></li><li><b>Copy Express Printing</b><span>Graphic Designer</span><span class="loc">Egypt</span><span class="dates">March 2020 — September 2023</span></li><li><b>Pixel Advertising</b><span>Graphic Designer</span><span class="loc">Egypt</span><span class="dates">January 2018 — February 2020</span></li></ul></article></div>
+<article class="panel" id="previous-works"><small>Previous experience</small><h3>Earlier professional roles</h3><ul class="previous"><li><b>Tamayuz Business Solutions</b><span>Design Manager</span><span class="loc">Saudi Arabia</span><span class="dates">January 2025 — January 2026</span></li><li><b>Mumakinat Business Services</b><span>Design Manager</span><span class="loc">Saudi Arabia</span><span class="dates">November 2023 — November 2024</span></li><li><b>Copy Express Printing</b><span>Graphic Designer</span><span class="loc">Egypt</span><span class="dates">March 2020 — September 2023</span></li><li><b>Pixel Advertising</b><span>Graphic Designer</span><span class="loc">Egypt</span><span class="dates">January 2018 — February 2020</span></li></ul></article></div>
 </section>
 <section class="content" id="skills">
-<header class="section-top"><div><span class="num">02 / TECHNICAL SKILLS</span><h2>Technical Skills</h2></div><p>From concept development to polished visual deliverables across digital, motion and print</p></header>
+<header class="section-top"><div><span class="num">02 / PREVIOUS WORKS</span><h2>Previous Works</h2></div><p>From concept development to polished visual deliverables across digital, motion and print</p></header>
 <div class="skillgrid">
 <a class="skillcard gallery-trigger" href="logos.html"><span class="index">01</span><h3>Brand &amp; identity</h3><p>Brand identity, logo design and typography</p><span class="gallery-cta">View logo gallery <span class="gallery-count">09</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></a>
 <a class="skillcard gallery-trigger" href="motion.html"><span class="index">02</span><h3>Motion &amp; video</h3><p>Motion graphics, video editing and visual effects (VFX)</p><span class="gallery-cta">View video gallery <span class="gallery-count">17</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></a>
@@ -344,6 +353,18 @@ html[dir="ltr"] .skills-ticker{--t-from:-52px;--t-to:52px}
 <a class="skillcard gallery-trigger" href="print.html"><span class="index">04</span><h3>Print design</h3><p>Print-ready artwork, layout and prepress</p><span class="gallery-cta">View print gallery <span class="gallery-count">07</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></a>
 <a class="skillcard gallery-trigger" href="mockups.html"><span class="index">05</span><h3>Corporate &amp; educational</h3><p>Presentations, reports and learning content</p><span class="gallery-cta">View mockup gallery <span class="gallery-count">40</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></a>
 </div>
+<div class="capabilities" id="capabilities"><span class="num">SKILLS</span><div class="capgrid">
+<div class="capitem"><span class="capnum">01</span><div><h3>Logo design</h3><p>Logomarks and wordmarks for brands and initiatives</p></div></div>
+<div class="capitem"><span class="capnum">02</span><div><h3>Typography</h3><p>Type pairing and hierarchy for brand and editorial work</p></div></div>
+<div class="capitem"><span class="capnum">03</span><div><h3>Presentation design</h3><p>Structured, polished decks for institutional and educational settings</p></div></div>
+<div class="capitem"><span class="capnum">04</span><div><h3>Corporate reports</h3><p>Reports and documents with clear layouts and visual order</p></div></div>
+<div class="capitem"><span class="capnum">05</span><div><h3>Learning content</h3><p>Visual content for courses, programs and learning platforms</p></div></div>
+<div class="capitem"><span class="capnum">06</span><div><h3>Prepress &amp; print production</h3><p>Print-ready artwork prepared for production</p></div></div>
+<div class="capitem"><span class="capnum">07</span><div><h3>2D motion graphics</h3><p>Animated graphics and short video pieces</p></div></div>
+<div class="capitem"><span class="capnum">08</span><div><h3>Editing &amp; visual effects (VFX)</h3><p>Cutting, timing and visual effects for finished videos</p></div></div>
+<div class="capitem"><span class="capnum">09</span><div><h3>Design management &amp; art direction</h3><p>Leading design work and visual direction for projects</p></div></div>
+<div class="capitem"><span class="capnum">10</span><div><h3>AI-assisted design workflows</h3><p>Using AI tools within graphic design and creative production</p></div></div>
+</div></div>
 <div class="toolbox"><h3>Software Skills</h3><ul class="tools">
 <li class="tool"><span class="appicon" style="--app:#142c49;--ink:#75c9ff">Ps</span>Adobe Photoshop</li>
 <li class="tool"><span class="appicon" style="--app:#4b290e;--ink:#ffb15b">Ai</span>Adobe Illustrator</li>
@@ -397,7 +418,7 @@ const ITEMS=[
 {img:'logo-env-bio.jpg',enT:'ENV.BIO',enD:'Logo · Environmental identity',arT:'بيئي وحيوي',arD:'شعار · هوية بيئية'}]},
 {skillEn:'Motion & video',skillAr:'الموشن والفيديو',href:'motion.html',cards:[
 {img:'motion-10.webp',enT:'Robotics in nature',enD:'Cinematic storytelling · 0:52',arT:'الروبوتات في الطبيعة',arD:'سرد سينمائي · 0:52'},
-{img:'motion-06.webp',enT:'Robotics character animation',enD:'3D motion graphics · 1:04',arT:'تحريك شخصية روبوت',arD:'موشن جرافيك ثلاثي الأبعاد · 1:04'},
+{img:'motion-06.webp',enT:'Robotics character animation',enD:'2D motion graphics · 1:04',arT:'تحريك شخصية روبوت',arD:'موشن جرافيك ثنائي الأبعاد · 1:04'},
 {img:'motion-02.webp',enT:'Heritage meets technology',enD:'Cinematic storytelling · 0:46',arT:'حين يلتقي التراث بالتقنية',arD:'سرد سينمائي · 0:46'}]},
 {skillEn:'Digital advertising',skillAr:'الإعلان الرقمي',href:'digital.html',cards:[
 {img:'ad-social-campaigns-overview.jpg',enT:'Social media campaigns for WRO and FIRST',enD:'Campaigns and visual content for WRO, FIRST and educational programs',arT:'حملات سوشيال ميديا لـ WRO وFIRST',arD:'حملات ومحتوى بصري لـ WRO وFIRST والبرامج التعليمية'},
