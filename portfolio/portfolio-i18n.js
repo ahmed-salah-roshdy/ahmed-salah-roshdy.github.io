@@ -96,8 +96,8 @@
     /* ---------- main page: expertise ---------- */
     "03 / SELECTED WORK & CASE STUDIES": "03 / أعمال مختارة ودراسات حالة",
     "Selected Work & Case Studies": "أعمال مختارة ودراسات حالة",
-    "02 / WHAT I BRING TO YOUR BUSINESS": "02 / القيمة التي تقدمها للشركات",
-    "What I Bring to Your Business": "القيمة التي تقدمها للشركات",
+    "02 / WHAT I BRING TO YOUR BUSINESS": "02 / القيمة التي أقدمها إلى الشركة",
+    "What I Bring to Your Business": "القيمة التي أقدمها إلى الشركة",
     "04 / CREATIVE EXPERTISE": "04 / الخبرة الإبداعية",
     "07 / TOOLS & SOFTWARE": "07 / البرامج والأدوات التقنية",
     "Tools & Software": "البرامج والأدوات التقنية",
@@ -184,10 +184,10 @@
 
     /* ---------- main page: contact ---------- */
     "09 / CONTACT INFORMATION": "09 / معلومات التواصل",
-    "Let's Create Something That Matters": "لنصنع شيئًا ذا أهمية",
-    "Looking for a multidisciplinary designer who combines creativity, motion, and strategic visual communication?": "تبحث عن مصمم متعدد التخصصات يجمع بين الإبداع والموشن والاتصال البصري الاستراتيجي؟",
-    "I'm open to opportunities where design can make a meaningful impact on brands, audiences, and businesses.": "أنا منفتح على الفرص التي يمكن للتصميم فيها أن يُحدث أثرًا ذا معنى في العلامات والجمهور والأعمال.",
-    "Based in Riyadh, Saudi Arabia.": "مقيم في الرياض، السعودية.",
+    "Creativity. Mastery. Impact.": "إبداع. إتقان. أثر.",
+    "I design with purpose and create for impact.": "أصمم بهدف، وأبدع من أجل الأثر.",
+    "I combine design, motion, and strategic thinking to craft visual solutions that go beyond aesthetics — connecting brands with their audiences and supporting their goals.": "أجمع بين التصميم والموشن والتفكير الاستراتيجي لصناعة حلول بصرية تتجاوز الجمال، وتربط العلامات التجارية بجمهورها وتدعم أهدافها.",
+    "Based in Riyadh, Saudi Arabia, and available for creative collaborations and opportunities.": "مقيم في الرياض، السعودية، ومتاح للتعاون والفرص الإبداعية.",
     "Email": "البريد الإلكتروني",
     "Phone": "الهاتف",
     "Portfolio": "ملف الأعمال",
